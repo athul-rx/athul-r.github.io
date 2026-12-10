@@ -1,4 +1,232 @@
-<link rel="stylesheet" href="https://unpkg.com/lenis@1.1.13/dist/lenis.css">
-<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
-<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
-<script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Athul R — Product Designer</title>
+  <meta name="description" content="Portfolio of Athul R, a product designer crafting thoughtful, human-centred digital products.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://unpkg.com/lenis@1.1.13/dist/lenis.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Preloader -->
+  <div class="loader" aria-hidden="true">
+    <span class="loader__count">0</span>
+    <span class="loader__label">Loading portfolio</span>
+  </div>
+
+  <div class="progress" aria-hidden="true"></div>
+  <div class="cursor" aria-hidden="true"><span class="cursor__label"></span></div>
+
+  <header class="nav">
+    <a href="#top" class="nav__logo">Athul R<span>.</span></a>
+    <nav class="nav__links">
+      <a href="#work" data-magnetic>Work</a>
+      <a href="#about" data-magnetic>About</a>
+      <a href="#process" data-magnetic>Process</a>
+      <a href="#contact" class="nav__cta" data-magnetic>Let’s talk</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <!-- HERO -->
+    <section class="hero">
+      <p class="eyebrow reveal">Product Designer — UI / UX</p>
+      <h1 class="hero__title" aria-label="Designing calm, considered digital products.">
+        <span class="line"><span class="line__inner">Designing calm,</span></span>
+        <span class="line"><span class="line__inner">considered <em>digital</em></span></span>
+        <span class="line"><span class="line__inner">products.</span></span>
+      </h1>
+      <div class="hero__foot">
+        <p class="hero__lead reveal">
+          I’m Athul — I turn complex problems into simple, beautiful experiences through research, systems thinking and obsessive craft.
+        </p>
+        <a href="#work" class="scroll-cue reveal" data-magnetic>
+          <span>Scroll</span><i></i>
+        </a>
+      </div>
+      <div class="hero__orb" aria-hidden="true"></div>
+    </section>
+
+    <!-- MARQUEE -->
+    <section class="marquee" aria-hidden="true">
+      <div class="marquee__track">
+        <span>User Research</span><span>✦</span><span>Interaction Design</span><span>✦</span>
+        <span>Design Systems</span><span>✦</span><span>Prototyping</span><span>✦</span>
+        <span>Usability Testing</span><span>✦</span><span>Visual Design</span><span>✦</span>
+        <span>User Research</span><span>✦</span><span>Interaction Design</span><span>✦</span>
+        <span>Design Systems</span><span>✦</span><span>Prototyping</span><span>✦</span>
+        <span>Usability Testing</span><span>✦</span><span>Visual Design</span><span>✦</span>
+      </div>
+    </section>
+
+    <!-- WORK -->
+    <section class="work" id="work">
+      <div class="section-head">
+        <p class="eyebrow">Selected work</p>
+        <h2 class="split">Five case studies,<br><em>five stories.</em></h2>
+      </div>
+
+      <!--
+        ================================================================
+        HOW TO EDIT A PROJECT
+        - Replace title, summary, tags, year, role in each <article>.
+        - Replace the .project__media contents with your image:
+            <img src="images/your-image.jpg" alt="Describe it">
+        - Point the href at your case study page or Behance/Figma link.
+        ================================================================
+      -->
+
+      <article class="project" data-theme="a">
+        <a href="#" class="project__link" data-cursor="View">
+          <div class="project__media">
+            <div class="project__img">
+              <!-- Replace with <img> -->
+              <div class="ph ph--phone"><i></i><i></i><i></i></div>
+              <span class="ph__note">Project image · 16:10</span>
+            </div>
+          </div>
+          <div class="project__info">
+            <span class="project__num">01</span>
+            <h3>Project Title One</h3>
+            <p>One or two lines on the problem, your approach and the outcome. Replace this with your case-study summary.</p>
+            <ul class="tags"><li>Mobile App</li><li>Fintech</li><li>UX Research</li></ul>
+            <span class="project__meta">2025 · Lead Designer</span>
+          </div>
+        </a>
+      </article>
+
+      <article class="project project--flip" data-theme="b">
+        <a href="#" class="project__link" data-cursor="View">
+          <div class="project__media">
+            <div class="project__img">
+              <div class="ph ph--dash"><i></i><i></i><i></i></div>
+              <span class="ph__note">Project image · 16:10</span>
+            </div>
+          </div>
+          <div class="project__info">
+            <span class="project__num">02</span>
+            <h3>Project Title Two</h3>
+            <p>One or two lines on the problem, your approach and the outcome. Replace this with your case-study summary.</p>
+            <ul class="tags"><li>Web App</li><li>SaaS</li><li>Dashboard</li></ul>
+            <span class="project__meta">2025 · Product Designer</span>
+          </div>
+        </a>
+      </article>
+
+      <article class="project" data-theme="c">
+        <a href="#" class="project__link" data-cursor="View">
+          <div class="project__media">
+            <div class="project__img">
+              <div class="ph ph--cards"><i></i><i></i><i></i></div>
+              <span class="ph__note">Project image · 16:10</span>
+            </div>
+          </div>
+          <div class="project__info">
+            <span class="project__num">03</span>
+            <h3>Project Title Three</h3>
+            <p>One or two lines on the problem, your approach and the outcome. Replace this with your case-study summary.</p>
+            <ul class="tags"><li>Design System</li><li>Component Library</li></ul>
+            <span class="project__meta">2024 · Design Systems</span>
+          </div>
+        </a>
+      </article>
+
+      <article class="project project--flip" data-theme="d">
+        <a href="#" class="project__link" data-cursor="View">
+          <div class="project__media">
+            <div class="project__img">
+              <div class="ph ph--phone"><i></i><i></i><i></i></div>
+              <span class="ph__note">Project image · 16:10</span>
+            </div>
+          </div>
+          <div class="project__info">
+            <span class="project__num">04</span>
+            <h3>Project Title Four</h3>
+            <p>One or two lines on the problem, your approach and the outcome. Replace this with your case-study summary.</p>
+            <ul class="tags"><li>E-commerce</li><li>Conversion</li><li>UI Design</li></ul>
+            <span class="project__meta">2024 · UI/UX Designer</span>
+          </div>
+        </a>
+      </article>
+
+      <article class="project" data-theme="e">
+        <a href="#" class="project__link" data-cursor="View">
+          <div class="project__media">
+            <div class="project__img">
+              <div class="ph ph--dash"><i></i><i></i><i></i></div>
+              <span class="ph__note">Project image · 16:10</span>
+            </div>
+          </div>
+          <div class="project__info">
+            <span class="project__num">05</span>
+            <h3>Project Title Five</h3>
+            <p>One or two lines on the problem, your approach and the outcome. Replace this with your case-study summary.</p>
+            <ul class="tags"><li>Concept</li><li>Healthcare</li><li>Prototype</li></ul>
+            <span class="project__meta">2023 · Concept Project</span>
+          </div>
+        </a>
+      </article>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="about" id="about">
+      <p class="eyebrow">About</p>
+      <div class="about__grid">
+        <h2 class="about__statement">
+          I believe great design is quiet. It removes friction, earns trust and lets people get on with their day.
+        </h2>
+        <div class="about__body">
+          <p>Write a short bio here — where you’re based, what you’ve worked on, and what you care about in design. Two or three sentences is plenty.</p>
+          <ul class="stats">
+            <li><strong data-count="5">0</strong><span>Years designing</span></li>
+            <li><strong data-count="20" data-suffix="+">0</strong><span>Projects shipped</span></li>
+            <li><strong data-count="8">0</strong><span>Happy teams</span></li>
+          </ul>
+          <p class="note">Update these numbers with your own.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROCESS -->
+    <section class="process" id="process">
+      <div class="section-head">
+        <p class="eyebrow">Process</p>
+        <h2 class="split">How I <em>work.</em></h2>
+      </div>
+      <ol class="steps">
+        <li><span>01</span><h3>Discover</h3><p>Interviews, audits and analytics to understand people and the problem.</p></li>
+        <li><span>02</span><h3>Define</h3><p>Turning insight into clear goals, journeys and design principles.</p></li>
+        <li><span>03</span><h3>Design</h3><p>Sketching, wireframing and crafting high-fidelity, interactive prototypes.</p></li>
+        <li><span>04</span><h3>Deliver</h3><p>Testing, iterating and handing off with systems developers love.</p></li>
+      </ol>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="contact" id="contact">
+      <p class="eyebrow">Contact</p>
+      <h2 class="contact__title split">Have a project<br>in mind? <em>Say hello.</em></h2>
+      <a class="contact__mail" href="mailto:hello@example.com" data-magnetic>hello@example.com</a>
+      <div class="contact__links">
+        <a href="#" data-magnetic>LinkedIn</a>
+        <a href="#" data-magnetic>Behance</a>
+        <a href="#" data-magnetic>Dribbble</a>
+        <a href="#" data-magnetic>Resume</a>
+      </div>
+      <footer class="footer">
+        <span>© <span id="year">2025</span> Athul R</span>
+        <a href="#top" data-magnetic>Back to top ↑</a>
+      </footer>
+    </section>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
